@@ -2,6 +2,8 @@
 
 [`@sagi.io/dns-over-https`](https://www.npmjs.com/package/@sagi.io/dns-over-https) is an RFC-8484 compliant Node.js [DNS over HTTPS](https://en.wikipedia.org/wiki/DNS_over_HTTPS) API.
 
+⭐ Built by the founder of **[OpenSay](https://opensay.co/?s=dns-over-https)** ([Anonymous Messaging Bot by OpenSay on the Slack Marketplace](https://slack.com/marketplace/AH64TE3NC-anonymous-messaging-bot-by-opensay)).
+
 [![CircleCI](https://circleci.com/gh/sagi/dns-over-https-node.svg?style=svg)](https://circleci.com/gh/sagi/dns-over-https-node)
 [![Coverage Status](https://coveralls.io/repos/github/sagi/dns-over-https-node/badge.svg?branch=master)](https://coveralls.io/github/sagi/dns-over-https-node?branch=master)
 [![MIT License](https://img.shields.io/npm/l/@sagi.io/dns-over-https.svg?style=flat-square)](http://opensource.org/licenses/MIT)
